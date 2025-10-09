@@ -9,7 +9,13 @@ public class HelloWorldController {
 	
 	@GetMapping("/message")
 	public String getmsg() {
+
 		return "Hello World";
+	}
+	@GetMapping("/details")
+	public String getdetails() {
+
+		return "Return details Sucussfully";
 	}
 
 }
