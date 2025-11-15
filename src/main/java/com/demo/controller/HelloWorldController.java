@@ -17,5 +17,11 @@ public class HelloWorldController {
 
 		return "Return details Sucussfully";
 	}
+	@PostMapping()
+	public static void test1(){
+		return;
+
+	}
+	//i have create new branch for coding
 
 }
