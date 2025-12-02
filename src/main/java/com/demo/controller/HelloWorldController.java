@@ -12,4 +12,9 @@ public class HelloWorldController {
 		return "Hello World";
 	}
 
+
+	@GetMapping("/new")
+	public String get() {
+		return "Hello World";
+	}
 }
